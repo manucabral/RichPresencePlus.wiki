@@ -1,4 +1,4 @@
-### Getting Started
+### Requirements
 
 1. **Download Python:**
    - Visit the [official Python website](https://www.python.org/downloads/).
