@@ -5,6 +5,8 @@
 
 ***
 
+# Content
+- [Getting Started](https://github.com/manucabral/RichPresencePlus/wiki/Getting-Started)
 
 
 
