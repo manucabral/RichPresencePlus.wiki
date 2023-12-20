@@ -6,7 +6,7 @@
 ***
 
 # Content
-- [Getting Started](https://github.com/manucabral/RichPresencePlus/wiki/Getting-Started)
+- [Introduction](https://github.com/manucabral/RichPresencePlus/wiki/Introduction)
 
 
 
